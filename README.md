@@ -1,4 +1,4 @@
-<p align="center">
+ <p align="center">
   <img
     src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,55:1E3A8A,100:2563EB&height=190&section=header&text=AURELIO&fontSize=48&fontColor=F8FAFC&fontAlignY=38&desc=SOFTWARE%20%2F%20AUTOMATION%20%2F%20WEB&descSize=14&descAlignY=60"
     width="100%"
@@ -20,7 +20,8 @@
 <p align="center">
   <a href="#about">ABOUT</a> &nbsp; / &nbsp;
   <a href="#tech-stack">TECH STACK</a> &nbsp; / &nbsp;
-  <a href="#github-stats">GITHUB STATS</a>
+  <a href="#github-stats">GITHUB STATS</a> &nbsp; / &nbsp;
+  <a href="#connect">CONNECT</a>
 </p>
 
 ---
@@ -63,6 +64,19 @@ functionality, and user experience.
     src="https://github-stats-extended.vercel.app/api/top-langs?username=AurelioMo&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&cache_seconds=86400"
     alt="Most used programming languages"
   />
+</p>
+
+---
+
+<h2 id="connect" align="center">Connect with me</h2>
+
+<p align="center">
+  <a href="https://www.instagram.com/m.aurelioo_/">
+    <img
+      src="https://img.shields.io/badge/Instagram-Connect-2563EB?style=for-the-badge&logo=instagram&logoColor=white"
+      alt="Instagram"
+    />
+  </a>
 </p>
 
 ---
