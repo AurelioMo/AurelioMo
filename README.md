@@ -68,19 +68,6 @@ functionality, and user experience.
 
 ---
 
-<h2 id="connect" align="center">Connect with me</h2>
-
-<p align="center">
-  <a href="https://www.instagram.com/m.aurelioo_/">
-    <img
-      src="https://img.shields.io/badge/Instagram-Connect-2563EB?style=for-the-badge&logo=instagram&logoColor=white"
-      alt="Instagram"
-    />
-  </a>
-</p>
-
----
-
 <p align="center">
   <sub>Designed with intention. Built through iteration.</sub>
 </p>
